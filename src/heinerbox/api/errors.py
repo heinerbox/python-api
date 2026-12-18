@@ -24,6 +24,9 @@ class NotFoundError(HeinerboxHTTPError):
     def __init__(self, detail: str = "") -> None:
         super().__init__(404, detail)
 
+class HeinerboxConnectionError(HeinerboxError):
+    """The live connection could not be opened, or was lost while reconnect=False."""
+
 def error_for_status(status: int, detail: str = "") -> HeinerboxHTTPError:
     if status == 400:
         return InvalidRequestError(detail)

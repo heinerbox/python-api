@@ -5,6 +5,7 @@ from itertools import islice
 
 from heinerbox.api._client import Client, Ordering, _build_rest_params
 from heinerbox.api._default import get_default_client
+from heinerbox.api._live import LiveStream
 from heinerbox.api.models import (
     AirTemperatureReading,
     HumidityReading,
@@ -74,6 +75,29 @@ class HistoryAccessor:
     def particulate_number_concentration(self,  start: datetime | None = None, end: datetime | None = None, *, sensor: str | None = None, ordering: Ordering | None = None, limit: int = 100) -> list[ParticulateNumberConcentrationReading]:
         return self._list(ParticulateNumberConcentrationReading, start, end, sensor=sensor, ordering=ordering, limit=limit)
 
+class LiveAccessor:
+    selection: "Selection"
+
+    def __init__(self, selection: "Selection") -> None:
+        self.selection = selection
+
+    def _stream[R: ReadingTypes](self, kind: type[R], *, sensor: str | None, reconnect: bool) -> LiveStream[R]:
+        return LiveStream(self.selection.client, kind, _TYPE_URLS[kind], self.selection.location_ids, sensor=sensor, reconnect=reconnect)
+
+    def air_temperature(self, *, sensor: str | None=None, reconnect: bool = True) -> LiveStream[AirTemperatureReading]:
+        return self._stream(AirTemperatureReading, sensor=sensor, reconnect=reconnect)
+
+    def humidity(self, *, sensor: str | None=None, reconnect: bool=True) -> LiveStream[HumidityReading]:
+        return self._stream(HumidityReading, sensor=sensor, reconnect=reconnect)
+
+    def noise_level(self, *, sensor: str | None=None, reconnect: bool=True) -> LiveStream[NoiseLevelReading]:
+        return self._stream(NoiseLevelReading, sensor=sensor, reconnect=reconnect)
+
+    def particulate_mass_concentration(self, *, sensor: str | None=None, reconnect: bool=True) -> LiveStream[ParticulateMassConcentrationReading]:
+        return self._stream(ParticulateMassConcentrationReading, sensor=sensor, reconnect=reconnect)
+
+    def particulate_number_concentration(self, *, sensor: str | None=None, reconnect: bool=True) -> LiveStream[ParticulateNumberConcentrationReading]:
+        return self._stream(ParticulateNumberConcentrationReading, sensor=sensor, reconnect=reconnect)
 
 class Selection():
     client: Client
@@ -83,7 +107,7 @@ class Selection():
         self.client = client
         self.location_ids = location_ids
         self.history = HistoryAccessor(self)
-        #self.live = LiveAccessor(self)
+        self.live = LiveAccessor(self)
 
     def __repr__(self) -> str:
         start = f"<Selection [{",".join(map(str, sorted(self.location_ids)))}]" if self.location_ids else "<Selection [all]"
