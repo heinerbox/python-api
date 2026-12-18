@@ -26,6 +26,10 @@ class ReadingMixin:
         return self.properties.acquisition.sensor_name
 
     @property
+    def component_type(self) -> str | None:
+        return self.properties.acquisition.component_type_name
+
+    @property
     def box_id(self) -> int:
         return self.properties.acquisition.sensorbox.id
 
@@ -63,6 +67,15 @@ class ParticulateNumberConcentrationReading(ReadingMixin, gen.ParticulateNumberC
 
 
 ReadingTypes = Union[AirTemperatureReading, HumidityReading, NoiseLevelReading, ParticulateMassConcentrationReading, ParticulateNumberConcentrationReading]
+
+def matches_sensor(reading: ReadingMixin, sensor: str)-> bool:
+    """True if `sensor` equals the reading's sensor_name or component_type_name (ignoring case)"""
+    if len(sensor) == 0:
+        return False
+    sen = sensor.casefold()
+    return sen == (reading.sensor or "").casefold() or sen == (reading.component_type or "").casefold()
+
+
 
 class FeatureCollection[T](BaseModel):
     type: str
