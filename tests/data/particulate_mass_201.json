@@ -1,0 +1,84 @@
+{
+    "type": "FeatureCollection",
+    "next": null,
+    "previous": null,
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 5000013,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "ts": "2026-12-01T12:20:00+01:00",
+                "unit": "µg/m³",
+                "acquisition": {
+                    "sensor_id": 1003,
+                    "sensor_name": "sps30",
+                    "component_type_name": "SPS30 PM Sensor",
+                    "sensorbox": {
+                        "id": 901,
+                        "name": "Heinerbox T1"
+                    },
+                    "sensorbox_configured_node_id": 901,
+                    "location_id": 201,
+                    "aggregation": {
+                        "period": {
+                            "value": "10",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-12-01T12:10:00+01:00",
+                        "method": "single_sample",
+                        "sample_count": 1
+                    }
+                },
+                "value": "7.6",
+                "nominal_size_nm": 1000
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 5000014,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "ts": "2026-12-01T12:15:00+01:00",
+                "unit": "µg/m³",
+                "acquisition": {
+                    "sensor_id": 1003,
+                    "sensor_name": "sps30",
+                    "component_type_name": "SPS30 PM Sensor",
+                    "sensorbox": {
+                        "id": 901,
+                        "name": "Heinerbox T1"
+                    },
+                    "sensorbox_configured_node_id": 901,
+                    "location_id": 201,
+                    "aggregation": {
+                        "period": {
+                            "value": "10",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-12-01T12:05:00+01:00",
+                        "method": "single_sample",
+                        "sample_count": 1
+                    }
+                },
+                "value": "8.1",
+                "nominal_size_nm": 1000
+            }
+        }
+    ]
+}

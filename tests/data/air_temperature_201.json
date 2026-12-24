@@ -1,0 +1,82 @@
+{
+    "type": "FeatureCollection",
+    "next": null,
+    "previous": null,
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 5000007,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "ts": "2026-12-01T12:20:00+01:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1001,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280",
+                    "sensorbox": {
+                        "id": 901,
+                        "name": "Heinerbox T1"
+                    },
+                    "sensorbox_configured_node_id": 901,
+                    "location_id": 201,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-12-01T12:15:00+01:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "4.125"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 5000008,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "ts": "2026-12-01T12:15:00+01:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1001,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280",
+                    "sensorbox": {
+                        "id": 901,
+                        "name": "Heinerbox T1"
+                    },
+                    "sensorbox_configured_node_id": 901,
+                    "location_id": 201,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-12-01T12:10:00+01:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "4.250"
+            }
+        }
+    ]
+}

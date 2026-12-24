@@ -1,0 +1,34 @@
+{
+    "type": "FeatureCollection",
+    "count": 2,
+    "next": "https://api.heinerbox.tu-darmstadt.de/api/v1/locations/?limit=1&offset=1",
+    "previous": null,
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 201,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "id": 201,
+                "name": "Testheimer Straße",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?location=201",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?location=201",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?location=201",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?location=201",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?location=201"
+            }
+        }
+    ]
+}

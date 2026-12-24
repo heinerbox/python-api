@@ -1,0 +1,116 @@
+{
+    "type": "FeatureCollection",
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 5000017,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "ts": "2026-12-01T12:25:00+01:00",
+                "unit": "% rel.",
+                "acquisition": {
+                    "sensor_id": 1001,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280",
+                    "sensorbox": {
+                        "id": 901,
+                        "name": "Heinerbox T1"
+                    },
+                    "sensorbox_configured_node_id": 901,
+                    "location_id": 201,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-12-01T12:20:00+01:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "40.750"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 5000018,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.6625,
+                    49.879
+                ]
+            },
+            "properties": {
+                "ts": "2026-12-01T12:25:00+01:00",
+                "unit": "% rel.",
+                "acquisition": {
+                    "sensor_id": 1002,
+                    "sensor_name": "sht31",
+                    "component_type_name": "SHT31-D Breakout",
+                    "sensorbox": {
+                        "id": 902,
+                        "name": "Heinerbox T2"
+                    },
+                    "sensorbox_configured_node_id": 902,
+                    "location_id": 202,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-12-01T12:20:00+01:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "43.500"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 5000019,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "ts": "2026-12-01T12:26:00+01:00",
+                "unit": "% rel.",
+                "acquisition": {
+                    "sensor_id": 1001,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280",
+                    "sensorbox": {
+                        "id": 901,
+                        "name": "Heinerbox T1"
+                    },
+                    "sensorbox_configured_node_id": 901,
+                    "location_id": 201,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-12-01T12:21:00+01:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "40.800"
+            }
+        }
+    ]
+}
