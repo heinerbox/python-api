@@ -1,0 +1,126 @@
+{
+    "type": "FeatureCollection",
+    "count": 5,
+    "next": null,
+    "previous": null,
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 182,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66025099,
+                    49.88198336
+                ]
+            },
+            "properties": {
+                "id": 182,
+                "name": "Liebfrauenstraße 67",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=geojson&location=182",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=geojson&location=182",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=geojson&location=182",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=geojson&location=182",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=geojson&location=182"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 188,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.6601049,
+                    49.8826028
+                ]
+            },
+            "properties": {
+                "id": 188,
+                "name": "Heinheimer Straße 98",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=geojson&location=188",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=geojson&location=188",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=geojson&location=188",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=geojson&location=188",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=geojson&location=188"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 251,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.6636573,
+                    49.8804252
+                ]
+            },
+            "properties": {
+                "id": 251,
+                "name": "Wenckstraße 58",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=geojson&location=251",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=geojson&location=251",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=geojson&location=251",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=geojson&location=251",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=geojson&location=251"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 278,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "id": 278,
+                "name": "Heinheimer Straße 67",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=geojson&location=278",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=geojson&location=278",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=geojson&location=278",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=geojson&location=278",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=geojson&location=278"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 281,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.657240908773133,
+                    49.87801816872883
+                ]
+            },
+            "properties": {
+                "id": 281,
+                "name": "Pankratiusstr. 2",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=geojson&location=281",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=geojson&location=281",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=geojson&location=281",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=geojson&location=281",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=geojson&location=281"
+            }
+        }
+    ]
+}

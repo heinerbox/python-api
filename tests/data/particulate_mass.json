@@ -1,0 +1,121 @@
+{
+    "type": "FeatureCollection",
+    "next": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?cursor=bz0z&format=json&limit=3&location=182",
+    "previous": null,
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 1059917,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66025099,
+                    49.88198336
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T16:23:52.014072+02:00",
+                "unit": "µg/m³",
+                "acquisition": {
+                    "sensor_id": 440,
+                    "sensor_name": "sps30",
+                    "component_type_name": "SPS30 PM Sensor",
+                    "sensorbox": {
+                        "id": 48,
+                        "name": "Heinerbox 34"
+                    },
+                    "sensorbox_configured_node_id": 34,
+                    "location_id": 182,
+                    "aggregation": {
+                        "period": {
+                            "value": "10",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T16:13:52.014072+02:00",
+                        "method": "single_sample",
+                        "sample_count": 1
+                    }
+                },
+                "value": "7.6",
+                "nominal_size_nm": 1000
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1059918,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66025099,
+                    49.88198336
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T16:23:52.014072+02:00",
+                "unit": "µg/m³",
+                "acquisition": {
+                    "sensor_id": 440,
+                    "sensor_name": "sps30",
+                    "component_type_name": "SPS30 PM Sensor",
+                    "sensorbox": {
+                        "id": 48,
+                        "name": "Heinerbox 34"
+                    },
+                    "sensorbox_configured_node_id": 34,
+                    "location_id": 182,
+                    "aggregation": {
+                        "period": {
+                            "value": "10",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T16:13:52.014072+02:00",
+                        "method": "single_sample",
+                        "sample_count": 1
+                    }
+                },
+                "value": "7.6",
+                "nominal_size_nm": 2500
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1059919,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66025099,
+                    49.88198336
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T16:23:52.014072+02:00",
+                "unit": "µg/m³",
+                "acquisition": {
+                    "sensor_id": 440,
+                    "sensor_name": "sps30",
+                    "component_type_name": "SPS30 PM Sensor",
+                    "sensorbox": {
+                        "id": 48,
+                        "name": "Heinerbox 34"
+                    },
+                    "sensorbox_configured_node_id": 34,
+                    "location_id": 182,
+                    "aggregation": {
+                        "period": {
+                            "value": "10",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T16:13:52.014072+02:00",
+                        "method": "single_sample",
+                        "sample_count": 1
+                    }
+                },
+                "value": "7.6",
+                "nominal_size_nm": 4000
+            }
+        }
+    ]
+}

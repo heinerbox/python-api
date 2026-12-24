@@ -1,0 +1,126 @@
+{
+    "type": "FeatureCollection",
+    "count": 5,
+    "next": null,
+    "previous": null,
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 140,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66133149,
+                    49.87837406
+                ]
+            },
+            "properties": {
+                "id": 140,
+                "name": "Heinheimer Straße",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=json&location=140",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=json&location=140",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=json&location=140",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=json&location=140",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=json&location=140"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 146,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66120099,
+                    49.87911269
+                ]
+            },
+            "properties": {
+                "id": 146,
+                "name": "Heinheimer Straße/Datterichweg",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=json&location=146",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=json&location=146",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=json&location=146",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=json&location=146",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=json&location=146"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 182,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66025099,
+                    49.88198336
+                ]
+            },
+            "properties": {
+                "id": 182,
+                "name": "Liebfrauenstraße 67",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=json&location=182",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=json&location=182",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=json&location=182",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=json&location=182",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=json&location=182"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 188,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.6601049,
+                    49.8826028
+                ]
+            },
+            "properties": {
+                "id": 188,
+                "name": "Heinheimer Straße 98",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=json&location=188",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=json&location=188",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=json&location=188",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=json&location=188",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=json&location=188"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 255,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.664154,
+                    49.8802027
+                ]
+            },
+            "properties": {
+                "id": 255,
+                "name": "Kranichsteiner Straße 38, Taunusplatz",
+                "type": "StreetLamp"
+            },
+            "links": {
+                "temperature_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?format=json&location=255",
+                "humidity_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/humidity/?format=json&location=255",
+                "particulate_mass_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-mass/?format=json&location=255",
+                "particulate_number_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/particulate-number/?format=json&location=255",
+                "noise_level_data": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/noise-level/?format=json&location=255"
+            }
+        }
+    ]
+}

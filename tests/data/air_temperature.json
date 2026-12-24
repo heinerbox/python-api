@@ -1,0 +1,370 @@
+{
+    "type": "FeatureCollection",
+    "next": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?cursor=cD0yMDI2LTA5LTA0KzE1JTNBMzklM0ExNS4xNjc5MjYlMkIwMCUzQTAw&format=json&limit=10&location=278",
+    "previous": "https://api.heinerbox.tu-darmstadt.de/api/v1/data/air-temperature/?cursor=cj0xJnA9MjAyNi0wOS0wNCsxNCUzQTU0JTNBNTYuMzc5MDkzJTJCMDAlM0EwMA%3D%3D&format=json&limit=10&location=278",
+    "license": {
+        "name": "All rights reserved"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "id": 1517679,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T16:54:56.379093+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1215,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280-on-a-Stick Rev. 3 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T16:49:56.379093+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "31.029"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1517724,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T16:59:53.416771+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1215,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280-on-a-Stick Rev. 3 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T16:54:53.416771+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "30.910"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1517725,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T16:59:53.614771+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 841,
+                    "sensor_name": "sht45",
+                    "component_type_name": "SHT45-AD1F Stick Rev. 2 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T16:54:53.614771+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "31.487"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1517736,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T16:59:57.898113+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1289,
+                    "sensor_name": "sht35",
+                    "component_type_name": "SHT35-DIS-F Stick Rev. 2 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T16:54:57.898113+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "31.590"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1517958,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T17:28:24.505093+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1215,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280-on-a-Stick Rev. 3 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T17:23:24.505093+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "30.843"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1517999,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T17:34:15.905297+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 841,
+                    "sensor_name": "sht45",
+                    "component_type_name": "SHT45-AD1F Stick Rev. 2 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T17:29:15.905297+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "30.953"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1518000,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T17:34:15.910297+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1289,
+                    "sensor_name": "sht35",
+                    "component_type_name": "SHT35-DIS-F Stick Rev. 2 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T17:29:15.910297+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "30.990"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1518032,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T17:39:12.885244+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1215,
+                    "sensor_name": "bme280",
+                    "component_type_name": "BME280-on-a-Stick Rev. 3 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T17:34:12.885244+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "30.267"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1518033,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T17:39:13.016244+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 841,
+                    "sensor_name": "sht45",
+                    "component_type_name": "SHT45-AD1F Stick Rev. 2 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T17:34:13.016244+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "30.831"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 1518036,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    8.66057365,
+                    49.88170263
+                ]
+            },
+            "properties": {
+                "ts": "2026-09-04T17:39:15.167926+02:00",
+                "unit": "°C",
+                "acquisition": {
+                    "sensor_id": 1289,
+                    "sensor_name": "sht35",
+                    "component_type_name": "SHT35-DIS-F Stick Rev. 2 (2×qwiic)",
+                    "sensorbox": {
+                        "id": 61,
+                        "name": "Heinerbox 47"
+                    },
+                    "sensorbox_configured_node_id": 47,
+                    "location_id": 278,
+                    "aggregation": {
+                        "period": {
+                            "value": "5",
+                            "unit": "min"
+                        },
+                        "period_start_ts": "2026-09-04T17:34:15.167926+02:00",
+                        "method": "avg",
+                        "sample_count": 30
+                    }
+                },
+                "value": "30.847"
+            }
+        }
+    ]
+}
