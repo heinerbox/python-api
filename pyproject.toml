@@ -25,6 +25,11 @@ dev = [
     "pyright"
 ]
 
+[project.optional-dependencies]
+examples = [
+    "matplotlib"
+]
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
