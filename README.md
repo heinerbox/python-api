@@ -19,7 +19,7 @@ pip install heinerbox-api
 If you want to run the examples, install the `examples` extras:
 
 ```bash
-pip install heinerbox-api[examples]
+pip install 'heinerbox-api[examples]'
 ```
 
 ## Usage
@@ -39,10 +39,18 @@ A selection of `Heinerboxes` is iterable and yields `Heinerbox` instances
 
 ### Location Information
 
-Each box selection carries its `location` information:
+Each box selection carries its `location` information.
+A location is a place where a sensor box can be mounted, and has a unique identifier (`location.id`).
+When a sensor box fails and needs to be replaced, the location stays the same, but the ID of the box at the location changes.
+This is to keep track of changed hardware, e.g., replacing sensors with an already long lifetime with fresh ones, which may introduce biases.
 
 ```py
-single_box.location
+# Print properties for a single box
+l = single_box.location
+print(f"Location: {l.name}")
+print(f"  Unique ID: {l.id}")
+print(f"  Longitude: {l.lon}")
+print(f"  Latitude:  {l.lat}")
 
 # Many boxes are iterable and yield single box instances
 all_locations = [box.location for box in all_boxes]
@@ -59,16 +67,21 @@ List access is capped at 100 entries by default, but can be overwritten using th
 However, choose this wisely so you do not run into the API's rate limit.
 
 ```py
+from datetime import datetime, timedelta, UTC
 
-end = datetime.datetime.now()
-start = end - datetime.timedelta(hours=1)
+end = datetime.now(tz=UTC)
+start = end - timedelta(hours=1)
 
 # Get a list of all humidity data in the timeframe
 # The default limit is 100 entries
-single_box.history.humidity(start=start, end=end)
+humidity = single_box.history.humidity(start=start, end=end)
+for h in humidity:
+    print(f"{h.ts.isoformat()}  {h.value:10}  {h.sensor:10}")
 
 # You can define higher limits
-single_box.history.humidity(start=start, end=end, limit=500)
+humidity = single_box.history.humidity(start=start, end=end, limit=500)
+for h in humidity:
+    print(f"{h.ts.isoformat()}  {h.value:10}  {h.sensor:10}")
 ```
 
 Iteration happens lazily via paginated queries.
@@ -101,3 +114,7 @@ async def live_particulate_numbers():
 ```
 
 It is usable with the `sensor` filter.
+
+### More Examples
+
+The `examples` directory contains more examples, like how you can use the data to plot a map of sensor box locations with matplotlib.
