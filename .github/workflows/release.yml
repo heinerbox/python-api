@@ -36,8 +36,12 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     environment:
-      name: testpypi
-      url: https://test.pypi.org/p/heinerbox-api
+      name: pypi
+      url: https://pypi.org/p/heinerbox-api
+      # Use the following to publish to test.pypi.org
+      # (and change the gh-action-pypi-publish step further down as well!)
+      # name: testpypi
+      # url: https://test.pypi.org/p/heinerbox-api
     permissions:
       id-token: write
     steps:
@@ -46,8 +50,10 @@ jobs:
           name: dist
           path: dist/
       - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
-        with:
-          repository-url: https://test.pypi.org/legacy/
+        # Comment out to publish to test.pypi.org
+        # (and change the environment above as well!)
+        # with:
+        #  repository-url: https://test.pypi.org/legacy/
 
   release-github:
     name: Create release on GitHub
