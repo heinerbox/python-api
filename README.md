@@ -7,8 +7,6 @@ It can be used to access historic and live data with all related metadata.
 
 To install, run:
 
-TODO: Add correct package name
-
 ```bash
 pip install heinerbox-api
 ```
