@@ -1,6 +1,6 @@
 [project]
 name = "heinerbox-api"
-description = "Add your description here"
+description = "The Heinerbox is an urban sensor box developed in the emergenCITY research project at Technical University of Darmstadt, Germany. This Python library provides access to the data collected by the sensor boxes, both historical and real-time."
 dynamic = ["version"]
 readme = "README.md"
 authors = [
