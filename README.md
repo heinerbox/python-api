@@ -1,7 +1,12 @@
 # Heinerbox Python API
 
-This library is designed to give easy access to the [Heinerbox API](https://api.heinerbox.tu-darmstadt.de).
+The [Heinerbox](https://heinerbox.tu-darmstadt.de) is an an environmental sensor box, which has been developed in the [emergenCITY](https://www.emergencity.de) research center at the [Technical University of Darmstadt](https://www.tu-darmstadt.de/), Germany.
+Currently, about 40 boxes are deployed on lamp posts in the Martinsviertel area of Darmstadt, measuring microclimate, particulate matter, noise levels, noise classes and vehicle counts.
+This Python library is designed to give easy access to the collected data using the [Heinerbox open data API](https://api.heinerbox.tu-darmstadt.de).
 It can be used to access historic and live data with all related metadata.
+
+While this library is released under a permissive [MIT license](LICENSE), using the data has to happen in accordance with the rules presented in the [specification file](https://api.heinerbox.tu-darmstadt.de/api/v1/openapi.json).
+This specifically means that, while AI agents can implement code importing this library, the AI agent must never execute requests against the API by itself.
 
 ## Installation
 
